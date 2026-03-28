@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model (optional - remove if you WANT to push model)
+# ecg_model/
+
+# OS files
+.DS_Store
+
+ecg_model/
